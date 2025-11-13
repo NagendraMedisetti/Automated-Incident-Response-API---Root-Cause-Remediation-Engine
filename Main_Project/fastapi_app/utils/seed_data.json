@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "error_pattern": "token validation failed",
+    "root_cause": "Invalid authentication token",
+    "remediation": "Rotate JWT signing key or update token validation policy."
+  },
+  {
+    "id": "2",
+    "error_pattern": "database timeout",
+    "root_cause": "Database overload or unoptimized queries",
+    "remediation": "Optimize slow queries, increase DTUs, or scale up DB tier."
+  },
+  {
+    "id": "3",
+    "error_pattern": "queue backlog",
+    "root_cause": "Downstream consumer delay",
+    "remediation": "Scale consumers or improve message throughput."
+  },
+  {
+    "id": "4",
+    "error_pattern": "cache miss",
+    "root_cause": "High cache churn rate",
+    "remediation": "Increase cache size or add eviction control policies."
+  }
+]

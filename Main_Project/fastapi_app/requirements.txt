@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+azure-cosmos
+azure-functions
+azure-servicebus
+azure-identity
+requests
+sentence-transformers
+faiss-cpu
+numpy
+google-generativeai
+gunicorn
